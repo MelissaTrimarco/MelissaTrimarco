@@ -1,4 +1,4 @@
--# Hi, I'm Melissa Trimarco
+# Hi, I'm Melissa Trimarco
 
 **HTML Email Developer · Template Specialist · Customer Communications Management**  
 📍 Chicago, IL &nbsp;|&nbsp; 💼 [melissatrimarco.com](https://www.melissatrimarco.com) &nbsp;|&nbsp; 🔗 [linkedin.com/in/melissa-trimarco](https://linkedin.com/in/melissa-trimarco)
@@ -9,7 +9,7 @@
 
 I build digital communications that have to work — not just look good in preview, but actually render correctly across every email client, platform, and device your audience uses. Accessibly, and at enterprise scale.
 
-I've been at **Computershare Communication Services** since 2017 and am now the sole HTML email developer, having built every US email template from scratch across a platform that delivers **550 million communications annually** to **10,000+ organizations** in regulated financial services, utilities, and wealth management.
+I've been at **Computershare Communication Services** since 2017. As the company's sole HTML email developer through my build years, I coded every US email template from scratch; today I'm the **senior email developer and point person for all digital communications** — training the team and leading email development across a platform that delivers **550 million communications annually** to **10,000+ organizations** in regulated financial services, utilities, and wealth management.
 
 My day-to-day spans four disciplines at once:
 
